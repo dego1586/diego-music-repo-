@@ -1,0 +1,19 @@
+{
+  "name": "Diego Fernández Repo",
+  "author": "Diego Fernández",
+  "description": "Repositorio oficial de extensiones de música para Mornye",
+  "version": 1,
+  "extensions": [
+    {
+      "id": "com.diegofernandez.ytmusic",
+      "name": "Diego Fernández YT Music",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "author": "Diego Fernández",
+      "description": "Streaming de música rápido y sin anuncios para Mornye",
+      "lang": "es",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Youtube_Music_icon.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/dego1586/diego-music-repo-/main/extension.js"
+    }
+  ]
+}
